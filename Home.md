@@ -16,8 +16,8 @@ We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencie
 
 ## Branching model
 
-**main branch** - Production branch
-**dev branch** - Primary developer branch. TBD
+**main branch** - Production branch  
+**dev branch** - Primary developer branch. TBD  
 **gh-pages branch** - Automatically created branch from the /_site@master folder that builds to a static website  
 **{other} branch** - Unique branches for new features or individual developer work  
 
